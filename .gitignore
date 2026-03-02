@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python tooling caches/reports
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Notebooks / local runtime files
+.ipynb_checkpoints/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Optional local env files
+.envrc
+
+# Instructor example repo copy (not part of submission)
+python-fast-api-first-class-project-main/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Local debug/test utility scripts
+debug_token.py
+test_connection.py
+test_db_direct.py
+test_jwt_token.py
+test_ml_model.py
+test_mysql.bat
+verify_chat_table.py
+verify_cascade.py
+update_db_cascade.py
+update_user_firstname.py
+add_chat_sessions_table.py
